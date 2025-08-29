@@ -1,0 +1,1177 @@
+[debug] [2025-08-29T19:59:14.411Z] ----------------------------------------------------------------------
+[debug] [2025-08-29T19:59:14.418Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\suzys\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-08-29T19:59:14.419Z] CLI Version:   14.14.0
+[debug] [2025-08-29T19:59:14.419Z] Platform:      win32
+[debug] [2025-08-29T19:59:14.420Z] Node Version:  v22.18.0
+[debug] [2025-08-29T19:59:14.421Z] Time:          Fri Aug 29 2025 16:59:14 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-08-29T19:59:14.421Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-29T19:59:14.980Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-29T19:59:14.982Z] > authorizing via signed-in user (suzyscampos12@gmail.com)
+[debug] [2025-08-29T19:59:14.982Z] [iam] checking project lar-seguro-76fan for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-08-29T19:59:14.984Z] Checked if tokens are valid: false, expires at: 1756497133560
+[debug] [2025-08-29T19:59:14.985Z] Checked if tokens are valid: false, expires at: 1756497133560
+[debug] [2025-08-29T19:59:14.985Z] > refreshing access token with scopes: []
+[debug] [2025-08-29T19:59:14.989Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-08-29T19:59:14.989Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-29T19:59:15.639Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-08-29T19:59:15.639Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-29T19:59:15.652Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions [none]
+[debug] [2025-08-29T19:59:15.652Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions x-goog-quota-user=projects/lar-seguro-76fan
+[debug] [2025-08-29T19:59:15.652Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-29T19:59:16.686Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions 200
+[debug] [2025-08-29T19:59:16.686Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-29T19:59:16.686Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:16.686Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:16.687Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/lar-seguro-76fan/serviceAccounts/lar-seguro-76fan@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2025-08-29T19:59:16.687Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/lar-seguro-76fan/serviceAccounts/lar-seguro-76fan@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-08-29T19:59:17.836Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/lar-seguro-76fan/serviceAccounts/lar-seguro-76fan@appspot.gserviceaccount.com:testIamPermissions 200
+[debug] [2025-08-29T19:59:17.837Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/lar-seguro-76fan/serviceAccounts/lar-seguro-76fan@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-08-29T19:59:17.839Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:17.839Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:17.840Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan [none]
+[debug] [2025-08-29T19:59:18.603Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan 200
+[debug] [2025-08-29T19:59:18.603Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan {"projectId":"lar-seguro-76fan","projectNumber":"951306744726","displayName":"Lar Seguro","name":"projects/lar-seguro-76fan","resources":{"hostingSite":"lar-seguro-76fan"},"state":"ACTIVE","etag":"1_79677cee-09b0-40b9-b430-ddc9fe49bc16"}
+[debug] [2025-08-29T19:59:30.410Z] defaultcredentials: writing to file C:\Users\suzys\AppData\Roaming\firebase\suzyscampos12_gmail_com_application_default_credentials.json
+[debug] [2025-08-29T19:59:30.458Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:30.459Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:30.459Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites pageToken=&pageSize=10
+[debug] [2025-08-29T19:59:31.891Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites 200
+[debug] [2025-08-29T19:59:31.891Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites {"sites":[{"name":"projects/lar-seguro-76fan/sites/lar-seguro-76fan","defaultUrl":"https://lar-seguro-76fan.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-29T19:59:31.892Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:31.893Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:31.893Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites 
+[debug] [2025-08-29T19:59:32.268Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites 200
+[debug] [2025-08-29T19:59:32.268Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites {"sites":[{"name":"projects/lar-seguro-76fan/sites/lar-seguro-76fan","defaultUrl":"https://lar-seguro-76fan.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-29T19:59:32.268Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:32.269Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:32.269Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan/webApps/-/config [none]
+[debug] [2025-08-29T19:59:33.427Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan/webApps/-/config 200
+[debug] [2025-08-29T19:59:33.427Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan/webApps/-/config {"projectId":"lar-seguro-76fan","appId":"1:951306744726:web:d57961e8dc59a8648fe3b7","storageBucket":"lar-seguro-76fan.firebasestorage.app","apiKey":"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg","authDomain":"lar-seguro-76fan.firebaseapp.com","messagingSenderId":"951306744726"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 15.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2025-08-29T19:59:55.158Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:55.158Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T19:59:55.158Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites/lar-seguro-76fan [none]
+[debug] [2025-08-29T19:59:56.298Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites/lar-seguro-76fan 200
+[debug] [2025-08-29T19:59:56.298Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites/lar-seguro-76fan {"name":"projects/lar-seguro-76fan/sites/lar-seguro-76fan","defaultUrl":"https://lar-seguro-76fan.web.app","type":"DEFAULT_SITE"}
+[info]    ▲ Next.js 15.3.3
+
+[info]    - Environments: .env.local
+
+
+[info]    Creating an optimized production build ...
+
+[info]  ⚠ Compiled with warnings in 12.0s
+
+
+[info] ./node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+./node_modules/handlebars/lib/index.js
+./node_modules/dotprompt/dist/index.js
+./node_modules/@genkit-ai/core/lib/registry.js
+./node_modules/genkit/lib/registry.js
+./node_modules/genkit/lib/genkit.js
+./node_modules/genkit/lib/index.mjs
+./src/ai/flows/analyze-user-reviews.ts
+./src/app/dashboard/insights/page.tsx
+
+./node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+./node_modules/handlebars/lib/index.js
+./node_modules/dotprompt/dist/index.js
+./node_modules/@genkit-ai/core/lib/registry.js
+./node_modules/genkit/lib/registry.js
+./node_modules/genkit/lib/genkit.js
+./node_modules/genkit/lib/index.mjs
+./src/ai/flows/analyze-user-reviews.ts
+./src/app/dashboard/insights/page.tsx
+
+./node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+./node_modules/handlebars/lib/index.js
+./node_modules/dotprompt/dist/index.js
+./node_modules/@genkit-ai/core/lib/registry.js
+./node_modules/genkit/lib/registry.js
+./node_modules/genkit/lib/genkit.js
+./node_modules/genkit/lib/index.mjs
+./src/ai/flows/analyze-user-reviews.ts
+./src/app/dashboard/insights/page.tsx
+
+
+[info]  ✓ Compiled successfully in 19.0s
+
+[info]    Skipping validation of types
+
+[info]    Skipping linting
+
+[info]    Collecting page data ...
+
+[info]    Generating static pages (0/31) ...
+
+[info]    Generating static pages (7/31) 
+
+[info]    Generating static pages (15/31) 
+
+[info]    Generating static pages (23/31) 
+
+[info]  ✓ Generating static pages (31/31)
+
+[info]    Finalizing page optimization ...
+
+[info]    Collecting build traces ...
+
+[info] 
+
+[info] Route (app)                                 Size  First Load JS
+┌ ○ /                                    1.28 kB         120 kB
+├ ○ /_not-found                            990 B         102 kB
+├ ○ /about                               1.27 kB         120 kB
+├ ○ /admin/login                         4.79 kB         273 kB
+├ ƒ /api/cartao-credito/gerar-cobranca     152 B         101 kB
+├ ƒ /api/pix/gerar-cobranca                152 B         101 kB
+├ ƒ /api/send-email                        152 B         101 kB
+├ ƒ /chat/[chatId]                       2.46 kB         301 kB
+├ ○ /contact                             1.28 kB         120 kB
+├ ○ /dashboard                           3.93 kB         262 kB
+├ ○ /dashboard/clients                   7.28 kB         265 kB
+├ ○ /dashboard/financial                 7.36 kB         302 kB
+├ ○ /dashboard/getting-started             152 B         101 kB
+├ ○ /dashboard/insights                  4.07 kB         113 kB
+├ ○ /dashboard/my-account                   6 kB         268 kB
+├ ○ /dashboard/profile                   5.74 kB         264 kB
+├ ○ /dashboard/providers                 4.25 kB         267 kB
+├ ƒ /dashboard/providers/[id]            5.75 kB         268 kB
+├ ○ /dashboard/providers/profile         9.64 kB         272 kB
+├ ○ /dashboard/reports                    119 kB         424 kB
+├ ○ /dashboard/services                  8.31 kB         274 kB
+├ ƒ /dashboard/services/[id]             11.1 kB         269 kB
+├ ○ /faq                                 4.16 kB         126 kB
+├ ○ /legal                                1.8 kB         121 kB
+├ ○ /login                               3.54 kB         271 kB
+├ ○ /pricing                             5.68 kB         124 kB
+├ ○ /register                            1.28 kB         120 kB
+├ ○ /register/client                     4.71 kB         277 kB
+├ ○ /register/provider                   6.94 kB         279 kB
+├ ○ /schedule                            8.01 kB         333 kB
+└ ○ /testimonials                        3.23 kB         122 kB
++ First Load JS shared by all             101 kB
+  ├ chunks/1684-7d08dbca54a56d48.js      45.8 kB
+  ├ chunks/4bd1b696-90bf7d723ce54e98.js  53.2 kB
+  └ other shared chunks (total)          2.04 kB
+
+
+[info] 
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+[info] Building a Cloud Function to run this application. This is needed due to:
+[info]  • non-static component /api/cartao-credito/gerar-cobranca/route
+[info]  • non-static component /api/pix/gerar-cobranca/route
+[info]  • non-static component /api/send-email/route
+[info]  • non-static component /chat/[chatId]/page
+[info]  • non-static component /dashboard/providers/[id]/page
+[debug] [2025-08-29T20:01:26.802Z]  • non-static component /dashboard/services/[id]/page
+[debug] [2025-08-29T20:01:26.802Z]  • route with server action /dashboard/providers/[id]
+[info]  • and 2 other reasons, use --debug to see more
+[info] 
+[debug] [2025-08-29T20:01:27.577Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:27.577Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:27.577Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites/lar-seguro-76fan [none]
+[debug] [2025-08-29T20:01:28.684Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites/lar-seguro-76fan 200
+[debug] [2025-08-29T20:01:28.685Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/lar-seguro-76fan/sites/lar-seguro-76fan {"name":"projects/lar-seguro-76fan/sites/lar-seguro-76fan","defaultUrl":"https://lar-seguro-76fan.web.app","type":"DEFAULT_SITE"}
+[warn] !  This integration expects Node version 16, 18, or 20. You're running version 22, problems may be encountered. 
+[debug] [2025-08-29T20:01:48.022Z] [web frameworks] effective firebase.json:  {
+  "hosting": [
+    {
+      "source": ".",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "frameworksBackend": {
+        "region": "us-central1"
+      },
+      "site": "lar-seguro-76fan",
+      "rewrites": [
+        {
+          "source": "/**",
+          "function": {
+            "functionId": "ssrlarseguro76fan",
+            "region": "us-central1",
+            "pinTag": true
+          }
+        }
+      ],
+      "redirects": [],
+      "headers": [
+        {
+          "source": "/_not-found",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/_not-found/layout,_N_T_/_not-found/page,_N_T_/_not-found"
+            }
+          ]
+        },
+        {
+          "source": "/about",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/about/layout,_N_T_/about/page,_N_T_/about"
+            }
+          ]
+        },
+        {
+          "source": "/favicon.ico",
+          "headers": [
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "content-type",
+              "value": "image/x-icon"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/favicon.ico/layout,_N_T_/favicon.ico/route,_N_T_/favicon.ico"
+            }
+          ]
+        },
+        {
+          "source": "/contact",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/contact/layout,_N_T_/contact/page,_N_T_/contact"
+            }
+          ]
+        },
+        {
+          "source": "/admin/login",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/login/layout,_N_T_/admin/login/page,_N_T_/admin/login"
+            }
+          ]
+        },
+        {
+          "source": "/faq",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/faq/layout,_N_T_/faq/page,_N_T_/faq"
+            }
+          ]
+        },
+        {
+          "source": "/legal",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/legal/layout,_N_T_/legal/page,_N_T_/legal"
+            }
+          ]
+        },
+        {
+          "source": "/login",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/login/layout,_N_T_/login/page,_N_T_/login"
+            }
+          ]
+        },
+        {
+          "source": "/pricing",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/pricing/layout,_N_T_/pricing/page,_N_T_/pricing"
+            }
+          ]
+        },
+        {
+          "source": "/register/client",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/register/layout,_N_T_/register/client/layout,_N_T_/register/client/page,_N_T_/register/client"
+            }
+          ]
+        },
+        {
+          "source": "/register",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/register/layout,_N_T_/register/page,_N_T_/register"
+            }
+          ]
+        },
+        {
+          "source": "/register/provider",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/register/layout,_N_T_/register/provider/layout,_N_T_/register/provider/page,_N_T_/register/provider"
+            }
+          ]
+        },
+        {
+          "source": "/testimonials",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/testimonials/layout,_N_T_/testimonials/page,_N_T_/testimonials"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/clients",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/clients/layout,_N_T_/dashboard/clients/page,_N_T_/dashboard/clients"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/financial",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/financial/layout,_N_T_/dashboard/financial/page,_N_T_/dashboard/financial"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/getting-started",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/getting-started/layout,_N_T_/dashboard/getting-started/page,_N_T_/dashboard/getting-started"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/insights",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/insights/layout,_N_T_/dashboard/insights/page,_N_T_/dashboard/insights"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/my-account",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/my-account/layout,_N_T_/dashboard/my-account/page,_N_T_/dashboard/my-account"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/profile",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/profile/layout,_N_T_/dashboard/profile/page,_N_T_/dashboard/profile"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/page,_N_T_/dashboard"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/providers",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/providers/layout,_N_T_/dashboard/providers/page,_N_T_/dashboard/providers"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/providers/profile",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/providers/layout,_N_T_/dashboard/providers/profile/layout,_N_T_/dashboard/providers/profile/page,_N_T_/dashboard/providers/profile"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/services",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/services/layout,_N_T_/dashboard/services/page,_N_T_/dashboard/services"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/reports",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/reports/layout,_N_T_/dashboard/reports/page,_N_T_/dashboard/reports"
+            }
+          ]
+        },
+        {
+          "source": "/schedule",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/schedule/layout,_N_T_/schedule/page,_N_T_/schedule"
+            }
+          ]
+        },
+        {
+          "source": "/**/*.[jt]s",
+          "headers": [
+            {
+              "key": "Set-Cookie",
+              "value": "__FIREBASE_DEFAULTS__=eyJjb25maWciOnsicHJvamVjdElkIjoibGFyLXNlZ3Vyby03NmZhbiIsImFwcElkIjoiMTo5NTEzMDY3NDQ3MjY6d2ViOmQ1Nzk2MWU4ZGM1OWE4NjQ4ZmUzYjciLCJzdG9yYWdlQnVja2V0IjoibGFyLXNlZ3Vyby03NmZhbi5maXJlYmFzZXN0b3JhZ2UuYXBwIiwiYXBpS2V5IjoiQUl6YVN5QUZySDdYSDFKdFZVR0I2UlduTk93QzRpelVUbUlLQmdnIiwiYXV0aERvbWFpbiI6Imxhci1zZWd1cm8tNzZmYW4uZmlyZWJhc2VhcHAuY29tIiwibWVzc2FnaW5nU2VuZGVySWQiOiI5NTEzMDY3NDQ3MjYifSwiX2F1dGhUb2tlblN5bmNVUkwiOiIvX19zZXNzaW9uIn0; SameSite=Strict; Expires=2027-07-25T06:41:48.021Z; Path=/;"
+            }
+          ]
+        }
+      ],
+      "cleanUrls": true,
+      "trailingSlash": false,
+      "public": ".firebase\\lar-seguro-76fan\\hosting",
+      "webFramework": "next_ssr"
+    }
+  ],
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log"
+      ]
+    },
+    {
+      "source": ".firebase\\lar-seguro-76fan\\functions",
+      "codebase": "firebase-frameworks-lar-seguro-76fan"
+    }
+  ]
+}
+[info] 
+[info] === Deploying to 'lar-seguro-76fan'...
+[info] 
+[info] i  deploying functions, hosting 
+[debug] [2025-08-29T20:01:48.027Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:48.027Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:48.027Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan [none]
+[debug] [2025-08-29T20:01:49.012Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan 200
+[debug] [2025-08-29T20:01:49.012Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan {"projectNumber":"951306744726","projectId":"lar-seguro-76fan","lifecycleState":"ACTIVE","name":"Lar Seguro","labels":{"monospace-workspace-id":"studio-9540418403","firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-08-16T06:32:03.189311Z"}
+[info] i  functions: preparing codebase default for deployment 
+[info] i  functions: preparing codebase firebase-frameworks-lar-seguro-76fan for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2025-08-29T20:01:49.021Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:49.021Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:49.021Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan/adminSdkConfig [none]
+[debug] [2025-08-29T20:01:49.750Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan/adminSdkConfig 200
+[debug] [2025-08-29T20:01:49.750Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/lar-seguro-76fan/adminSdkConfig {"projectId":"lar-seguro-76fan","storageBucket":"lar-seguro-76fan.firebasestorage.app"}
+[debug] [2025-08-29T20:01:49.750Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:49.750Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:01:49.750Z] >>> [apiv2][query] GET https://runtimeconfig.googleapis.com/v1beta1/projects/lar-seguro-76fan/configs [none]
+[debug] [2025-08-29T20:01:50.558Z] <<< [apiv2][status] GET https://runtimeconfig.googleapis.com/v1beta1/projects/lar-seguro-76fan/configs 200
+[debug] [2025-08-29T20:01:50.558Z] <<< [apiv2][body] GET https://runtimeconfig.googleapis.com/v1beta1/projects/lar-seguro-76fan/configs {}
+[debug] [2025-08-29T20:01:50.563Z] Validating nodejs source
+[warn] !  functions: Runtime Node.js 18 was deprecated on 2025-04-30 and will be decommissioned on 2025-10-30, after which you will not be able to deploy without upgrading. Consider upgrading now to avoid disruption. See https://cloud.google.com/functions/docs/runtime-support for full details on the lifecycle policy 
+[warn] !  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[warn] !  functions: Please note that there will be breaking changes when you upgrade. 
+[debug] [2025-08-29T20:01:52.226Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "lint": "eslint .",
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "18"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "firebase-admin": "^12.1.0",
+    "firebase-functions": "^5.0.1",
+    "stripe": "^15.8.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.15.0",
+    "eslint-config-google": "^0.14.0",
+    "firebase-functions-test": "^3.1.0"
+  },
+  "private": true
+}
+[debug] [2025-08-29T20:01:52.227Z] Building nodejs source
+[info] i  functions: Loading and analyzing source code for codebase default to determine what to deploy 
+[debug] [2025-08-29T20:01:52.229Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-08-29T20:01:52.252Z] Found firebase-functions binary at 'C:\MeusProjetos\servirlar-site\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8592
+
+[debug] [2025-08-29T20:01:54.978Z] Got response from /__/functions.yaml {"endpoints":{"api":{"platform":"gcfv1","availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"serviceAccountEmail":null,"vpc":null,"httpsTrigger":{},"entryPoint":"api"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2025-08-29T20:01:59.045Z] Validating nodejs source
+[debug] [2025-08-29T20:02:01.125Z] > [functions] package.json contents: {
+  "name": "nextn",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@genkit-ai/googleai": "^1.14.1",
+    "@genkit-ai/next": "^1.14.1",
+    "@hookform/resolvers": "^4.1.3",
+    "@radix-ui/react-accordion": "^1.2.3",
+    "@radix-ui/react-alert-dialog": "^1.1.6",
+    "@radix-ui/react-avatar": "^1.1.3",
+    "@radix-ui/react-checkbox": "^1.1.4",
+    "@radix-ui/react-collapsible": "^1.1.11",
+    "@radix-ui/react-dialog": "^1.1.6",
+    "@radix-ui/react-dropdown-menu": "^2.1.6",
+    "@radix-ui/react-label": "^2.1.2",
+    "@radix-ui/react-menubar": "^1.1.6",
+    "@radix-ui/react-popover": "^1.1.6",
+    "@radix-ui/react-progress": "^1.1.2",
+    "@radix-ui/react-radio-group": "^1.2.3",
+    "@radix-ui/react-scroll-area": "^1.2.3",
+    "@radix-ui/react-select": "^2.1.6",
+    "@radix-ui/react-separator": "^1.1.2",
+    "@radix-ui/react-slider": "^1.2.3",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@radix-ui/react-switch": "^1.1.3",
+    "@radix-ui/react-tabs": "^1.1.3",
+    "@radix-ui/react-toast": "^1.2.6",
+    "@radix-ui/react-tooltip": "^1.1.8",
+    "@stripe/stripe-js": "^4.1.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "dotenv": "^16.5.0",
+    "embla-carousel-react": "^8.6.0",
+    "firebase": "^11.9.1",
+    "geofire-common": "^6.0.0",
+    "genkit": "^1.14.1",
+    "lucide-react": "^0.475.0",
+    "next": "15.3.3",
+    "patch-package": "^8.0.0",
+    "react": "^18.3.1",
+    "react-day-picker": "^8.10.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.54.2",
+    "recharts": "^2.15.1",
+    "resend": "^3.5.0",
+    "tailwind-merge": "^3.0.1",
+    "tailwindcss-animate": "^1.0.7",
+    "zod": "^3.24.2",
+    "firebase-frameworks": "^0.11.0",
+    "firebase-functions": "^6.0.1",
+    "firebase-admin": "^11.11.1"
+  },
+  "main": "server.js",
+  "engines": {
+    "node": "20"
+  }
+}
+[debug] [2025-08-29T20:02:01.126Z] Building nodejs source
+[info] i  functions: Loading and analyzing source code for codebase firebase-frameworks-lar-seguro-76fan to determine what to deploy 
+[debug] [2025-08-29T20:02:01.127Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-08-29T20:02:01.143Z] Found firebase-functions binary at 'C:\MeusProjetos\servirlar-site\.firebase\lar-seguro-76fan\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8422
+
+[debug] [2025-08-29T20:02:02.758Z] Got response from /__/functions.yaml {"endpoints":{"ssrlarseguro76fan":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","region":["us-central1"],"labels":{},"httpsTrigger":{},"entryPoint":"ssrlarseguro76fan"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[info] i  extensions: ensuring required API firebaseextensions.googleapis.com is enabled... 
+[debug] [2025-08-29T20:02:06.841Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-29T20:02:06.841Z] > authorizing via signed-in user (suzyscampos12@gmail.com)
+[debug] [2025-08-29T20:02:06.842Z] [iam] checking project lar-seguro-76fan for permissions ["firebase.projects.get","firebaseextensions.instances.list"]
+[debug] [2025-08-29T20:02:06.842Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:06.842Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:06.842Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions [none]
+[debug] [2025-08-29T20:02:06.842Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions x-goog-quota-user=projects/lar-seguro-76fan
+[debug] [2025-08-29T20:02:06.843Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions {"permissions":["firebase.projects.get","firebaseextensions.instances.list"]}
+[debug] [2025-08-29T20:02:07.850Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions 200
+[debug] [2025-08-29T20:02:07.850Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan:testIamPermissions {"permissions":["firebase.projects.get","firebaseextensions.instances.list"]}
+[debug] [2025-08-29T20:02:07.851Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:07.851Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:07.851Z] >>> [apiv2][query] GET https://firebaseextensions.googleapis.com/v1beta/projects/lar-seguro-76fan/instances pageSize=100&pageToken=
+[debug] [2025-08-29T20:02:09.066Z] <<< [apiv2][status] GET https://firebaseextensions.googleapis.com/v1beta/projects/lar-seguro-76fan/instances 200
+[debug] [2025-08-29T20:02:09.066Z] <<< [apiv2][body] GET https://firebaseextensions.googleapis.com/v1beta/projects/lar-seguro-76fan/instances {}
+[info] i  functions: Loaded environment variables from .env. 
+[info] i  functions: preparing functions directory for uploading... 
+[info] i  functions: packaged C:\MeusProjetos\servirlar-site\functions (78.66 KB) for uploading 
+[info] i  functions: preparing .firebase\lar-seguro-76fan\functions directory for uploading... 
+[info] i  functions: packaged C:\MeusProjetos\servirlar-site\.firebase\lar-seguro-76fan\functions (78.33 MB) for uploading 
+[debug] [2025-08-29T20:02:17.679Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:17.679Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:17.681Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v1/projects/lar-seguro-76fan/locations/-/functions [none]
+[debug] [2025-08-29T20:02:19.686Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v1/projects/lar-seguro-76fan/locations/-/functions 200
+[debug] [2025-08-29T20:02:19.686Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v1/projects/lar-seguro-76fan/locations/-/functions {"functions":[{"name":"projects/lar-seguro-76fan/locations/us-central1/functions/api","httpsTrigger":{"url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/api","securityLevel":"SECURE_ALWAYS"},"status":"ACTIVE","entryPoint":"api","timeout":"60s","availableMemoryMb":256,"serviceAccountEmail":"lar-seguro-76fan@appspot.gserviceaccount.com","updateTime":"2025-08-28T00:16:03.283117564Z","versionId":"1","labels":{"deployment-tool":"cli-firebase","firebase-functions-hash":"6ee8b9f19d1d038301f81d372d9978a44c4e9e32"},"sourceUploadUrl":"https://storage.googleapis.com/uploads-402864095337.us-central1.cloudfunctions.appspot.com/de54f19a-afd4-4aa7-bf03-17280d6d20c7.zip","environmentVariables":{"FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/functions/api"},"runtime":"nodejs18","ingressSettings":"ALLOW_ALL","buildId":"b1d74f07-7e1c-4e31-b523-42aa7a973078","buildEnvironmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"buildName":"projects/951306744726/locations/us-central1/builds/b1d74f07-7e1c-4e31-b523-42aa7a973078","dockerRegistry":"ARTIFACT_REGISTRY","automaticUpdatePolicy":{},"buildServiceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","satisfiesPzi":true}]}
+[debug] [2025-08-29T20:02:19.688Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:19.688Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:19.689Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/-/functions filter=environment%3D%22GEN_2%22
+[debug] [2025-08-29T20:02:21.086Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/-/functions 200
+[debug] [2025-08-29T20:02:21.086Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/-/functions {"functions":[{"name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"build":"projects/951306744726/locations/us-central1/builds/779f3619-8550-4052-9ee1-ea951f432057","runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"maxInstanceCount":3,"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","updateTime":"2025-08-29T19:31:32.341483886Z","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"2472c70611238580dc64f815a8c5cb3964e6314f"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","createTime":"2025-08-28T06:32:41.422131594Z","satisfiesPzi":true}]}
+[info] i  functions: ensuring required API run.googleapis.com is enabled... 
+[info] i  functions: ensuring required API eventarc.googleapis.com is enabled... 
+[info] i  functions: ensuring required API pubsub.googleapis.com is enabled... 
+[info] i  functions: ensuring required API storage.googleapis.com is enabled... 
+[info] i  functions: generating the service identity for pubsub.googleapis.com... 
+[debug] [2025-08-29T20:02:21.101Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:21.101Z] Checked if tokens are valid: true, expires at: 1756501154639
+[info] i  functions: generating the service identity for eventarc.googleapis.com... 
+[debug] [2025-08-29T20:02:21.102Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:21.102Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:21.102Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/pubsub.googleapis.com:generateServiceIdentity [none]
+[debug] [2025-08-29T20:02:21.102Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/pubsub.googleapis.com:generateServiceIdentity x-goog-quota-user=projects/951306744726
+[debug] [2025-08-29T20:02:21.103Z] >>> [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/pubsub.googleapis.com:generateServiceIdentity {}
+[debug] [2025-08-29T20:02:21.105Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/eventarc.googleapis.com:generateServiceIdentity [none]
+[debug] [2025-08-29T20:02:21.105Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/eventarc.googleapis.com:generateServiceIdentity x-goog-quota-user=projects/951306744726
+[debug] [2025-08-29T20:02:21.105Z] >>> [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/eventarc.googleapis.com:generateServiceIdentity {}
+[debug] [2025-08-29T20:02:22.365Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/eventarc.googleapis.com:generateServiceIdentity 200
+[debug] [2025-08-29T20:02:22.365Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/eventarc.googleapis.com:generateServiceIdentity {"name":"operations/finished.DONE_OPERATION","done":true,"response":{"@type":"type.googleapis.com/google.api.serviceusage.v1beta1.ServiceIdentity","email":"service-951306744726@gcp-sa-eventarc.iam.gserviceaccount.com","uniqueId":"109704973810017261814"}}
+[debug] [2025-08-29T20:02:22.399Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/pubsub.googleapis.com:generateServiceIdentity 200
+[debug] [2025-08-29T20:02:22.399Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/951306744726/services/pubsub.googleapis.com:generateServiceIdentity {"name":"operations/finished.DONE_OPERATION","done":true,"response":{"@type":"type.googleapis.com/google.api.serviceusage.v1beta1.ServiceIdentity","email":"service-951306744726@gcp-sa-pubsub.iam.gserviceaccount.com","uniqueId":"108155807597727435030"}}
+[debug] [2025-08-29T20:02:22.409Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:22.409Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:22.410Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan [none]
+[debug] [2025-08-29T20:02:23.420Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan 200
+[debug] [2025-08-29T20:02:23.421Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/lar-seguro-76fan {"projectNumber":"951306744726","projectId":"lar-seguro-76fan","lifecycleState":"ACTIVE","name":"Lar Seguro","labels":{"monospace-workspace-id":"studio-9540418403","firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-08-16T06:32:03.189311Z"}
+[debug] [2025-08-29T20:02:23.421Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:23.422Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:23.422Z] >>> [apiv2][query] GET https://compute.googleapis.com/compute/v1/projects/951306744726 [none]
+[debug] [2025-08-29T20:02:24.194Z] <<< [apiv2][status] GET https://compute.googleapis.com/compute/v1/projects/951306744726 403
+[debug] [2025-08-29T20:02:24.194Z] <<< [apiv2][body] GET https://compute.googleapis.com/compute/v1/projects/951306744726 {"error":{"code":403,"message":"Compute Engine API has not been used in project 951306744726 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","errors":[{"message":"Compute Engine API has not been used in project 951306744726 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","domain":"usageLimits","reason":"accessNotConfigured","extendedHelp":"https://console.developers.google.com"}],"status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"activationUrl":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726","consumer":"projects/951306744726","serviceTitle":"Compute Engine API","containerInfo":"951306744726","service":"compute.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Compute Engine API has not been used in project 951306744726 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726"}]}]}}
+[debug] [2025-08-29T20:02:24.195Z] unable to look up default compute service account. Falling back to 951306744726-compute@developer.gserviceaccount.com. Error: {"name":"FirebaseError","children":[],"context":{"body":{"error":{"code":403,"message":"Compute Engine API has not been used in project 951306744726 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","errors":[{"message":"Compute Engine API has not been used in project 951306744726 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","domain":"usageLimits","reason":"accessNotConfigured","extendedHelp":"https://console.developers.google.com"}],"status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"activationUrl":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726","consumer":"projects/951306744726","serviceTitle":"Compute Engine API","containerInfo":"951306744726","service":"compute.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Compute Engine API has not been used in project 951306744726 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726"}]}]}},"response":{"statusCode":403}},"exit":1,"message":"Request to https://compute.googleapis.com/compute/v1/projects/951306744726 had HTTP Error: 403, Compute Engine API has not been used in project 951306744726 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=951306744726 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":403}
+[debug] [2025-08-29T20:02:24.200Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:24.200Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:24.200Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/lar-seguro-76fan/versions [none]
+[debug] [2025-08-29T20:02:24.200Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/lar-seguro-76fan/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase","firebase-web-framework":"next_ssr"}}
+[debug] [2025-08-29T20:02:25.548Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/lar-seguro-76fan/versions 200
+[debug] [2025-08-29T20:02:25.548Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/lar-seguro-76fan/versions {"name":"projects/951306744726/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a","status":"CREATED","config":{},"labels":{"firebase-web-framework":"next_ssr","deployment-tool":"cli-firebase"}}
+[debug] [2025-08-29T20:02:25.550Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:25.550Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:25.550Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/lar-seguro-76fan/billingInfo [none]
+[debug] [2025-08-29T20:02:27.217Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/lar-seguro-76fan/billingInfo 200
+[debug] [2025-08-29T20:02:27.217Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/lar-seguro-76fan/billingInfo {"name":"projects/lar-seguro-76fan/billingInfo","projectId":"lar-seguro-76fan","billingAccountName":"billingAccounts/014945-2CD1B0-1F221E","billingEnabled":true}
+[debug] [2025-08-29T20:02:27.223Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:27.224Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:27.224Z] >>> [apiv2][query] POST https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/functions:generateUploadUrl [none]
+[debug] [2025-08-29T20:02:28.576Z] <<< [apiv2][status] POST https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/functions:generateUploadUrl 200
+[debug] [2025-08-29T20:02:28.576Z] <<< [apiv2][body] POST https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/functions:generateUploadUrl {"uploadUrl":"https://storage.googleapis.com/gcf-v2-uploads-951306744726.us-central1.cloudfunctions.appspot.com/c8443071-c9ab-48ee-8171-84244d3cc854.zip?GoogleAccessId=service-951306744726@gcf-admin-robot.iam.gserviceaccount.com&Expires=1756499548&Signature=Zx9ChUNL%2F7Q0JMxFJyxX78MW%2BqRupxFfENrYqkQO495CQaovXa8EW0BmNhuSD1AB0w7eLO%2Fi%2FqD4G0thZ%2BaexQ3Ik9AqLqLwvNgug8%2FE%2Bq6SDFfPoAifPVRf8lfaXvbB%2B1tybGq%2FmoRhspYKcXYJXHGtmEtX21vKzCztaGNXwgcJRUmnrXAYj1wOXWJazoK%2F%2FgpX3bjYZFolSSZR8fNox%2BTOZwz8GL2ZIi5aMpQJn2G7%2BGiuIkCw5EjMjUIP9V2uFtmyAil0sfpq0A1LlReT8r7%2FgpEllCgjqnyuFksDvIToPhajXYjNhSh6KQuGYks6qqNZ9ycDF7dIjkSwagnQNg%3D%3D","storageSource":{"bucket":"gcf-v2-uploads-951306744726.us-central1.cloudfunctions.appspot.com","object":"c8443071-c9ab-48ee-8171-84244d3cc854.zip"}}
+[debug] [2025-08-29T20:02:28.588Z] >>> [apiv2][query] PUT https://storage.googleapis.com/gcf-v2-uploads-951306744726.us-central1.cloudfunctions.appspot.com/c8443071-c9ab-48ee-8171-84244d3cc854.zip GoogleAccessId=service-951306744726%40gcf-admin-robot.iam.gserviceaccount.com&Expires=1756499548&Signature=Zx9ChUNL%2F7Q0JMxFJyxX78MW%2BqRupxFfENrYqkQO495CQaovXa8EW0BmNhuSD1AB0w7eLO%2Fi%2FqD4G0thZ%2BaexQ3Ik9AqLqLwvNgug8%2FE%2Bq6SDFfPoAifPVRf8lfaXvbB%2B1tybGq%2FmoRhspYKcXYJXHGtmEtX21vKzCztaGNXwgcJRUmnrXAYj1wOXWJazoK%2F%2FgpX3bjYZFolSSZR8fNox%2BTOZwz8GL2ZIi5aMpQJn2G7%2BGiuIkCw5EjMjUIP9V2uFtmyAil0sfpq0A1LlReT8r7%2FgpEllCgjqnyuFksDvIToPhajXYjNhSh6KQuGYks6qqNZ9ycDF7dIjkSwagnQNg%3D%3D
+[debug] [2025-08-29T20:02:28.588Z] >>> [apiv2][body] PUT https://storage.googleapis.com/gcf-v2-uploads-951306744726.us-central1.cloudfunctions.appspot.com/c8443071-c9ab-48ee-8171-84244d3cc854.zip [stream]
+[debug] [2025-08-29T20:02:44.224Z] <<< [apiv2][status] PUT https://storage.googleapis.com/gcf-v2-uploads-951306744726.us-central1.cloudfunctions.appspot.com/c8443071-c9ab-48ee-8171-84244d3cc854.zip 200
+[debug] [2025-08-29T20:02:44.224Z] <<< [apiv2][body] PUT https://storage.googleapis.com/gcf-v2-uploads-951306744726.us-central1.cloudfunctions.appspot.com/c8443071-c9ab-48ee-8171-84244d3cc854.zip [omitted]
+[info] +  functions: .firebase\lar-seguro-76fan\functions folder uploaded successfully 
+[info] i  hosting[lar-seguro-76fan]: beginning deploy... 
+[info] i  hosting[lar-seguro-76fan]: found 110 files in .firebase\lar-seguro-76fan\hosting 
+[debug] [2025-08-29T20:02:44.334Z] [hosting] uploading with 200 concurrency
+[debug] [2025-08-29T20:02:44.627Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:44.628Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:44.630Z] [hosting] hash cache [LmZpcmViYXNlXGxhci1zZWd1cm8tNzZmYW5caG9zdGluZw] stored for 110 files
+[debug] [2025-08-29T20:02:44.633Z] [hosting][hash queue][FINAL] {"max":252,"min":25,"avg":99.91818181818182,"active":0,"complete":110,"success":110,"errored":0,"retried":0,"total":110,"elapsed":290}
+[debug] [2025-08-29T20:02:44.634Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/951306744726/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a:populateFiles [none]
+[debug] [2025-08-29T20:02:44.635Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/951306744726/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a:populateFiles {"files":{"/logo-oficial.png":"46aab358182b202918b729401b9d78c68780bc5675f68773fd488075706f219e","/foto 1.jpg":"3b065e667bbd31b9b170fd96b3c9b6209ffe5b5cae96117d5f38665a73a111f0","/schedule.html":"f9162646cedaece9846a75787a83000bef0c01e5e94ccdf52baf9abfd2964968","/register.html":"f1ec2c9a59affe7f6c4c043db093f1ec9072006016ac146a7b037464f622d907","/pricing.html":"61904915b570d325a1479b1094b955fd419263565f047973fcfbc4e77b463159","/login.html":"d00d2c72d4428b0e3d68713e1f4606b630a777975fb8c6bd7779e2e589369cac","/favicon.ico":"e7a57e181d9a139671f3f3f6c523004cff011a2e259d69bcfe468e6ddc182eef","/index.html":"00197232f12d1a31f8d65253d76bba01ab6147c79a12f68473bf35fc8ad64c47","/legal.html":"8c6eaa3e654a5eb26c696fbfaab0d9d67ca4eb36ca149ca6debab1b286ddd6ad","/faq.html":"35ffec029a911567e32f80aaa19e81e2eaf057b5f3fb847905916f69ca8e6301","/404.html":"1b785876166cdca60b3c6db34f1481633683f11ac07544b655e9a914476492cb","/dashboard.html":"38b1d77434a3d759045cbe5429b077f14e358f8262602b11b851b8187a0c9282","/_next/static/media/fe0777f1195381cb-s.woff2":"7ea8aa4c12ee19cf9064b1f8d31a8093ca9b7a20c430bd26ce8fa9d28ca49791","/contact.html":"ac342d3d8f47f162092a42a5b658e05e0a39d165efc2ba25412171234506217f","/_next/static/media/f10b8e9d91f3edcb-s.woff2":"1bb6cff1da82f3a9b4f588c872083e412dc9756ff00e5c7a25a6ef9d5ac0d2ee","/_next/static/media/eafabf029ad39a43-s.p.woff2":"c5bd05024e1e2129db2746a432087f86ecee241a72d9990429e8e2a92f395391","/about.html":"8593a0cee4431dfc685a1302eecb531544196f804bd2fced2804ea9b82acf4cd","/_next/static/media/c3bc380753a8436c-s.woff2":"ce8f68446de64b95bdb0484f6347d2e2aaebb12aa191f5c513f553c91da79555","/_next/static/media/b957ea75a84b6ea7-s.p.woff2":"a59c0152a6ad63dbbd6d072df71a1928613ca4f1e0c57824b06cfbaaab15ec7d","/_next/static/media/b8442747db2a9bad-s.woff2":"78504aa3875c01bd8a96c398db6a029aaaa25dbdc3b2b9643d89c60ffc981dff","/_next/static/media/a1386beebedccca4-s.woff2":"5232b7db292516451404f5717dbecf3e86ebbd61263585e160ce44518bdf19fa","/_next/static/media/8888a3826f4a3af4-s.p.woff2":"de52eb28b773356b47ace1d81c28e1932d1ec1fa302cc5455f0c7c8384b77a6c","/_next/static/media/6245472ced48d3be-s.p.woff2":"98cb0f8f6ce0dc961c5a2fbcc3aeaec1e000fef3d5db37ada5e3e8529d3f7741","/_next/static/media/0484562807a97172-s.p.woff2":"bbf9d54f0278fe17c584ae99fbc265ea46f9972c2ba0e300bbef8329cd950333","/_next/static/chunks/webpack-31261e6da200436f.js":"ba886cade5f1a7b3a51f01f463c9b8f2e1ae619a0da77e213865dc9fce5d3fd9","/_next/static/chunks/main-app-4970058f3303e70a.js":"e42f65bec310041c71bbda1fbc564f1848e06ffc8f572238cf2173df6641a4b7","/_next/static/css/af2b99fbd7c23522.css":"c67b580463e69c7fad63e213c103e21e6b477652dfdc8a30ecc5d24b617a31f4","/_next/static/chunks/9341.4679a18e7cb6b113.js":"e8fab140fdddc09f22088270afbac0f552bf83b8ccf26d4c84569511424031a1","/_next/static/chunks/9438-804160896a53aa46.js":"eaf45cd08f911c0f0c8072646ec5c4c9a25be36b988f964fa0ed328d6f126d8c","/_next/static/chunks/8091.70fd4875ecc173ed.js":"c9ded262f78b9c0ea0fd4ec49b3eb3c303096fdbec278c2ddc33b28dfc59d326","/_next/static/chunks/795-13c38a3a728a1001.js":"83851af005d81e3fee548cd39874e6582dd3fe0834ef33767f01b559e90e7938","/_next/static/chunks/8374-e5e74282495e4fc6.js":"58797fd725c4fa3f634f6c1216a256a960645a4438d384d95c36cf65ef15f384","/_next/static/chunks/6766-9af2919a145f181c.js":"3353bb3be3955bdafd64d1c106d993b2f39328a14decb11e72f35393a5427178","/_next/static/chunks/7875-1e64d82052b2a3af.js":"4e2796eb4da60f795ab70f0c41cfcfa6a8f17d954ffa537b471500c9ee689cc9","/_next/static/chunks/5118-8d12eae373870e4c.js":"e647e73c2a3b5ce7ab044fc99af93025309179e9aefeedc633e79a07aeb85785","/_next/static/chunks/4684-8f42349625689d59.js":"f1d82b6b2d631b07eccd041a7e8695452a0cbee10f26fa575a8a194d0c9eeb90","/_next/static/chunks/4324-9ca9c6104c8f5a75.js":"f76e83c582c7fb156dde9ee99e914d78cd6ac7ccadae210b7a33d9437bcd49bb","/_next/static/chunks/4297-11cbff0a325204cf.js":"8e4c72ae4ecf82dc673d90b4e5e2c7c77b188bfbf0485551e5f84f33a00a3137","/testimonials.html":"d5af4bb5d4d55e9a24880b11c3e0c89486f4ffe693dc9d7a97b0aaf117efb767","/_next/static/media/f5b513e981884070-s.woff2":"3e11e66105c9f9b0c3dbc8fff9737c1931ced47c4365477f3c51cd0c1d840535","/_next/static/media/db911767852bc875-s.woff2":"7a5cb883e026e70eadf536ff2a4053303f2d104108ef9109d95d96792c9acec0","/_next/static/media/29e7bbdce9332268-s.woff2":"c3a0c0179ad6dff7ee771b0e1bbbee12175c086ea7e0000e6bd5ff47e09af4b2","/_next/static/media/29a4aea02fdee119-s.woff2":"18ee0d92e52a5b2014a47b9474dde5cab064b2e257cf817139126426aebd7713","/_next/static/media/034d78ad42e9620c-s.woff2":"e45679dfff636f4a386fab877f76e27139b3e60c3d1e11d31e527016c4157409","/_next/static/chunks/main-6bca5745f47869fb.js":"b70575941afb2a9eb14f78b5123e55c3a7261b1ebe44bcf34be19b176a76fdc5","/_next/static/chunks/7c86ec74-e75810efdbe9874f.js":"e8627be18a9d72f14e219a767f64ffd1d635ae8f86e0dbd2d2cca891e764a52b","/_next/static/chunks/polyfills-42372ed130431b0a.js":"18e28d3214eda45048d80d3925ea7627b809e69ad2e95f7f98459e9146a61c3d","/_next/static/chunks/2742-d3a498c774c16701.js":"8b6cd0fcebea834330197e7c87f0e5b3fea84131f9361ab9a9cd4ae6485c7bcd","/_next/static/chunks/4277-23d3626bb2535746.js":"00cb3bc5b935440836a0e677ba6bc9781735cff67d7fce8098866bba4be25fae","/_next/static/chunks/4229-8cbd070239c48a95.js":"52559544cd96c9b2bbb277018cfa35dba21e7d476fe4496fdbfc5320a731f377","/_next/static/chunks/pages/_error-8e377f71032eeb50.js":"e3b642f6fcf9c8fe4d2fbeeae6eefa6e38fa0ee0261191cb9015308cd0320d09","/_next/static/chunks/1087-2e78333cf5d613ed.js":"589785190775bd92b094557c5fa080047677a094e653ce7ea384a4658585ef77","/_next/static/chunks/pages/_app-a37343e56b7ff3e1.js":"1744f6551a430038253f3a4b7660b6789958b4d2505427aec0c9c137d316e856","/_next/static/chunks/app/page-34bd8b0c7a8add08.js":"363738ea7b14c1a3217f39994d4f9df12eebc6ba6062d3dc6ac420377d83f8ad","/_next/static/chunks/app/layout-b5a76bc72f48fc6e.js":"d1249dfd08595093386b83976e3787eb34bbfe0ec03143599522ff83acef5778","/_next/static/chunks/app/_not-found/page-33e90b694efc73a1.js":"157bc80eead719023136a3d9b3edabfbabb36d37670846a7ccddfef4c31cd867","/_next/static/chunks/app/testimonials/page-ae48ac93b2770cb5.js":"69dd9eb0761941434e6631167698ebc2303773cbb5b5b73c3f5e149394384e23","/_next/static/chunks/app/schedule/layout-e44002f97fb936cf.js":"704c717b48011d734c804bcdeacb43062eea4784d2fdce42fdddc9eccd32bf00","/_next/static/chunks/app/register/page-f70cf7e96fc17161.js":"363738ea7b14c1a3217f39994d4f9df12eebc6ba6062d3dc6ac420377d83f8ad","/_next/static/chunks/app/schedule/page-98e9ba13337ff34c.js":"61d36c4e71b187ede9396a37d30b8c0ec56c84aeacb496abadf64a06d1d6f4bd","/_next/static/chunks/app/register/provider/page-8cd8c5db8e21f597.js":"86417f60c70ac9e03f6305c8a4817cb6a4c55374d41106cbd2d7dba1867b86c6","/_next/static/chunks/app/register/client/page-d598bf3b2095d8c2.js":"012bcafb0efdfe80db50fbe142f9a35d09cb28ede72ef4a2bd151bb63ec0caa6","/_next/static/chunks/app/login/page-fface74147648eff.js":"9f91a36d30d6f7cf5c602dcb09a09eb9d3ba6dac7249445cd45e90cdde53d7b5","/_next/static/chunks/app/pricing/page-3e121c85b629e066.js":"4636f864b4d9c506fc6e26b70b176455c7e392314ff17aeaad9ba81a292c8652","/_next/static/chunks/app/legal/page-be5f421edb1065bd.js":"fcd894cf70cb7528ac3d76890691352959e5e8eb6055043c200fb7dcdb467e16","/_next/static/chunks/app/faq/page-fe0309837b86b4f5.js":"8053b3893488695817901f80dbe61246b28d5bc7a3b65ee21e84801bb009f577","/_next/static/chunks/app/dashboard/page-bb82e737234a6256.js":"f35634f4e3d9b95b5d8ad268a505276dd20bb971fc749161900c1081a9a2d829","/_next/static/chunks/app/dashboard/layout-77419db7491ac066.js":"6d849528ac55a8476a8186c448f652e30401ca80cd30ce3678fd4ed60f31456a","/_next/static/chunks/app/dashboard/services/page-b9b17a767001a3af.js":"da764019013f9e33f59ed4b48b6cc2e5bd5081b6a4ddaa9781dcff49c3a045a6","/_next/static/chunks/app/dashboard/providers/page-6b99246ce1225881.js":"cc251c230e35b339802531767e97f22958ea74f8edfc40b0165617becdbef80f","/_next/static/chunks/app/dashboard/services/[id]/page-d8095eff7b695fed.js":"2eacb10c26dcdcf5f38a7ef0b7e0f56d50b58d856c3cb14a0f3fd9c1ad514364","/_next/static/chunks/app/dashboard/reports/page-45c171f9b696f052.js":"ffa43718882920a3b97fed4cfa1e991cd1a5e241bf4c9ea30dce8736e3f57c0b","/_next/static/chunks/app/dashboard/providers/[id]/page-3390061722d60f0c.js":"cb43099267f4aa79d35c92fc4bc110f957fa617b87e68a51c1f873123f6ae8b6","/_next/static/chunks/app/dashboard/profile/page-c62188e3e8bba2b5.js":"3afbbe8fb9a7e35053fde42806a7dca1c956cb128062e072c868677798aacd00","/_next/static/chunks/app/dashboard/providers/profile/page-767395f16d2a48e4.js":"726cfeb37cd75a6ca9ab83812508d3e8c04ea27070f517868486230c4f33689d","/_next/static/chunks/app/dashboard/my-account/page-69848cb5afc546ce.js":"bb8d5c8ab9aee6c2aaf80176bc08125c7d53c358fe7848385b0e3608c87a75de","/_next/static/chunks/app/dashboard/insights/page-9056251b7e95378c.js":"a62f00baf5b33e0c1536e36c2b28ce28e2a1b10c7af2bc79f8abea1807dad292","/_next/static/chunks/framework-2c2be674e67eda3d.js":"5ef8b6560366eeba76517d20899d6a7b51ebec05f622f9ebf7dec51964e9e82e","/_next/static/chunks/app/dashboard/financial/page-41a0e06c61638d07.js":"d543578aab935a0843cfa9812d4af10aaa00f17b19ea08ccbd947045710eb115","/_next/static/chunks/app/dashboard/getting-started/page-e7fc3ca61c5dc4c1.js":"8bac45923f586c8a163f91d39a5b1a305a92ebff319d0713937e83dc148f7a15","/_next/static/chunks/472-84979ca4def67c1d.js":"2b80b97be4e42978c369df12718646f8e9dab8da0d48e758c0d52ae2ba28a3a7","/_next/static/chunks/app/contact/page-023cf92cc56b3817.js":"363738ea7b14c1a3217f39994d4f9df12eebc6ba6062d3dc6ac420377d83f8ad","/_next/static/chunks/app/dashboard/clients/page-c47518c5053b3ae5.js":"bd5bd530135a2ceafb2476305984c65118477ea3f144bc9e5a26b2c975aaaa77","/_next/static/chunks/1503-27e291d07337ddc1.js":"f38814718e5554b93b5b8c7ab5c5405dc56b3c1ac468b8cb6ff21f0a50804b22","/_next/static/chunks/4bd1b696-90bf7d723ce54e98.js":"29cdd232041d0df47f72f7651007e0403722780e68265b7cf52595b3a20e7541","/_next/static/chunks/app/chat/[chatId]/page-56ef231033dd5248.js":"7e1af06c7d347893fd9e29986324f99a33d84f9b3a78a49091880ac263e6bcf0","/_next/static/chunks/app/api/send-email/route-edf123422e99b24c.js":"8bac45923f586c8a163f91d39a5b1a305a92ebff319d0713937e83dc148f7a15","/_next/static/chunks/app/api/pix/gerar-cobranca/route-7554fc4701e7576d.js":"8bac45923f586c8a163f91d39a5b1a305a92ebff319d0713937e83dc148f7a15","/_next/static/chunks/app/api/cartao-credito/gerar-cobranca/route-c8015fdaa3c2764c.js":"8bac45923f586c8a163f91d39a5b1a305a92ebff319d0713937e83dc148f7a15","/_next/static/chunks/app/admin/login/page-d9af997e590f8530.js":"4ec6fa65cee086ff259be2113fe2cf3c503e329a30f88a74e2db33328849ac5f","/_next/static/chunks/app/about/page-7f032f45a120151f.js":"fefe6b1696770d28ee22a248a72b17994fb206bb5e669abfd826de46c865434d","/_next/static/chunks/2018-9c0570a1f74fbc3a.js":"df39fd26b7d0329cec5deb5cc20792a7440e6040a32bd44f7b08c168b7e74b06","/_next/static/-GZwEaAcYuGY3K7-BlOU2/_ssgManifest.js":"dc28a4dc92fe352ed5d2201bd3972ce47691bc8e89e0400a68d1541d0567c6d5","/_next/static/-GZwEaAcYuGY3K7-BlOU2/_buildManifest.js":"90055f1026711cccec8a26f61b0a3aac5c5de12944d141da28c7ac14e33ec71a","/register/provider.html":"8604704f8cf69a90025ee27578133bf1097888996426d83b2b3c6b6ba3a3f768","/register/client.html":"eb31286804359eac2f0966c89af0b2234f9e38b5362902fbb62e80c7b404382d","/dashboard/services.html":"998c37f3e553998be7766c58b18462716b09de5236c3eff0b13caa75b3449775","/dashboard/reports.html":"8b2ed48368dc61997608bc390e41fff862b5c21afd0c77a13efa513ef3084ddf","/dashboard/providers.html":"4b297add4aa11ec322a63bf1f5cbb63b3d79a8af13be56203acffae4ef39a2af","/dashboard/profile.html":"a536d2eb70e6fdbfce0e8a78f6a4cdd4317089bd30ed63731996fe36aa1c474f","/dashboard/my-account.html":"22a20666acc378fecbd9feaf6466dc6af2eb74e303d8aa2a9955155054ada6ab","/dashboard/insights.html":"5a8eae1b22420e0c36a9cc6e96019eac82a99b617141451a8e8334def77a877f","/dashboard/getting-started.html":"e5435458a2b753577f56c0a0510678184ee4f22ba2d1b4676f20c039781307ab","/_next/static/chunks/1684-7d08dbca54a56d48.js":"834362f1140a95b539289551bee314846c9b09ff17016d5c6f099e400e6091f8","/dashboard/financial.html":"459577cf9cad319663f6ee8ea6b50b7656c996ed7c9470bb388e1450dfb2f242","/dashboard/clients.html":"02220dcb6ebe596fa02b0668a407402d276bb44b8409992b5d9135ab3087bc42","/dashboard/providers/profile.html":"c3c8f68e142192011548935b068352bb8e8d9b16f2b5b2e126564fbf3f6c4e72","/admin/login.html":"fea02f56c0f30fcdee02b75703873ea85b1dd743441b9171e7a0ca21fe9d23c8","/_next/static/chunks/bc9e92e6-590f0293c2a24a7b.js":"93d9e2eca6aa7ff443adaef13cc335419731093681d87693a88a2e23032a6c6a","/_next/static/chunks/5004-1f294fd9de982bd6.js":"4dc623a49acda368817186a1d75049cffde1144c4b94299ffad106efb137a0c5"}}
+[debug] [2025-08-29T20:02:47.824Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/951306744726/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a:populateFiles 200
+[debug] [2025-08-29T20:02:47.824Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/951306744726/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a:populateFiles {"uploadRequiredHashes":["726cfeb37cd75a6ca9ab83812508d3e8c04ea27070f517868486230c4f33689d","c3c8f68e142192011548935b068352bb8e8d9b16f2b5b2e126564fbf3f6c4e72","eb31286804359eac2f0966c89af0b2234f9e38b5362902fbb62e80c7b404382d","012bcafb0efdfe80db50fbe142f9a35d09cb28ede72ef4a2bd151bb63ec0caa6","e647e73c2a3b5ce7ab044fc99af93025309179e9aefeedc633e79a07aeb85785","8b2ed48368dc61997608bc390e41fff862b5c21afd0c77a13efa513ef3084ddf","fea02f56c0f30fcdee02b75703873ea85b1dd743441b9171e7a0ca21fe9d23c8","d5af4bb5d4d55e9a24880b11c3e0c89486f4ffe693dc9d7a97b0aaf117efb767","998c37f3e553998be7766c58b18462716b09de5236c3eff0b13caa75b3449775","61904915b570d325a1479b1094b955fd419263565f047973fcfbc4e77b463159","e5435458a2b753577f56c0a0510678184ee4f22ba2d1b4676f20c039781307ab","35ffec029a911567e32f80aaa19e81e2eaf057b5f3fb847905916f69ca8e6301","f1ec2c9a59affe7f6c4c043db093f1ec9072006016ac146a7b037464f622d907","8604704f8cf69a90025ee27578133bf1097888996426d83b2b3c6b6ba3a3f768","c67b580463e69c7fad63e213c103e21e6b477652dfdc8a30ecc5d24b617a31f4","f9162646cedaece9846a75787a83000bef0c01e5e94ccdf52baf9abfd2964968","86417f60c70ac9e03f6305c8a4817cb6a4c55374d41106cbd2d7dba1867b86c6","8c6eaa3e654a5eb26c696fbfaab0d9d67ca4eb36ca149ca6debab1b286ddd6ad","4b297add4aa11ec322a63bf1f5cbb63b3d79a8af13be56203acffae4ef39a2af","459577cf9cad319663f6ee8ea6b50b7656c996ed7c9470bb388e1450dfb2f242","d00d2c72d4428b0e3d68713e1f4606b630a777975fb8c6bd7779e2e589369cac","38b1d77434a3d759045cbe5429b077f14e358f8262602b11b851b8187a0c9282","22a20666acc378fecbd9feaf6466dc6af2eb74e303d8aa2a9955155054ada6ab","00197232f12d1a31f8d65253d76bba01ab6147c79a12f68473bf35fc8ad64c47","02220dcb6ebe596fa02b0668a407402d276bb44b8409992b5d9135ab3087bc42","a536d2eb70e6fdbfce0e8a78f6a4cdd4317089bd30ed63731996fe36aa1c474f","1b785876166cdca60b3c6db34f1481633683f11ac07544b655e9a914476492cb","5a8eae1b22420e0c36a9cc6e96019eac82a99b617141451a8e8334def77a877f","ac342d3d8f47f162092a42a5b658e05e0a39d165efc2ba25412171234506217f","8593a0cee4431dfc685a1302eecb531544196f804bd2fced2804ea9b82acf4cd"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files"}
+[debug] [2025-08-29T20:02:47.825Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.825Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.825Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.825Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.826Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.827Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.827Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.828Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.828Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.828Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.829Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.829Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.829Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.829Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.829Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.830Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.830Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.830Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.830Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.830Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.830Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.831Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.831Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.831Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.831Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.831Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.831Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.832Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.833Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.834Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.834Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.834Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.834Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.836Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.836Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.837Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.837Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.838Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.839Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:47.839Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/726cfeb37cd75a6ca9ab83812508d3e8c04ea27070f517868486230c4f33689d [none]
+[debug] [2025-08-29T20:02:47.839Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/726cfeb37cd75a6ca9ab83812508d3e8c04ea27070f517868486230c4f33689d [stream]
+[debug] [2025-08-29T20:02:47.842Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c3c8f68e142192011548935b068352bb8e8d9b16f2b5b2e126564fbf3f6c4e72 [none]
+[debug] [2025-08-29T20:02:47.842Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c3c8f68e142192011548935b068352bb8e8d9b16f2b5b2e126564fbf3f6c4e72 [stream]
+[debug] [2025-08-29T20:02:47.844Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/eb31286804359eac2f0966c89af0b2234f9e38b5362902fbb62e80c7b404382d [none]
+[debug] [2025-08-29T20:02:47.844Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/eb31286804359eac2f0966c89af0b2234f9e38b5362902fbb62e80c7b404382d [stream]
+[debug] [2025-08-29T20:02:47.846Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/012bcafb0efdfe80db50fbe142f9a35d09cb28ede72ef4a2bd151bb63ec0caa6 [none]
+[debug] [2025-08-29T20:02:47.847Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/012bcafb0efdfe80db50fbe142f9a35d09cb28ede72ef4a2bd151bb63ec0caa6 [stream]
+[debug] [2025-08-29T20:02:47.848Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e647e73c2a3b5ce7ab044fc99af93025309179e9aefeedc633e79a07aeb85785 [none]
+[debug] [2025-08-29T20:02:47.848Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e647e73c2a3b5ce7ab044fc99af93025309179e9aefeedc633e79a07aeb85785 [stream]
+[debug] [2025-08-29T20:02:47.850Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8b2ed48368dc61997608bc390e41fff862b5c21afd0c77a13efa513ef3084ddf [none]
+[debug] [2025-08-29T20:02:47.850Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8b2ed48368dc61997608bc390e41fff862b5c21afd0c77a13efa513ef3084ddf [stream]
+[debug] [2025-08-29T20:02:47.853Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/fea02f56c0f30fcdee02b75703873ea85b1dd743441b9171e7a0ca21fe9d23c8 [none]
+[debug] [2025-08-29T20:02:47.853Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/fea02f56c0f30fcdee02b75703873ea85b1dd743441b9171e7a0ca21fe9d23c8 [stream]
+[debug] [2025-08-29T20:02:47.855Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d5af4bb5d4d55e9a24880b11c3e0c89486f4ffe693dc9d7a97b0aaf117efb767 [none]
+[debug] [2025-08-29T20:02:47.856Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d5af4bb5d4d55e9a24880b11c3e0c89486f4ffe693dc9d7a97b0aaf117efb767 [stream]
+[debug] [2025-08-29T20:02:47.857Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/998c37f3e553998be7766c58b18462716b09de5236c3eff0b13caa75b3449775 [none]
+[debug] [2025-08-29T20:02:47.857Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/998c37f3e553998be7766c58b18462716b09de5236c3eff0b13caa75b3449775 [stream]
+[debug] [2025-08-29T20:02:47.858Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/61904915b570d325a1479b1094b955fd419263565f047973fcfbc4e77b463159 [none]
+[debug] [2025-08-29T20:02:47.858Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/61904915b570d325a1479b1094b955fd419263565f047973fcfbc4e77b463159 [stream]
+[debug] [2025-08-29T20:02:47.859Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e5435458a2b753577f56c0a0510678184ee4f22ba2d1b4676f20c039781307ab [none]
+[debug] [2025-08-29T20:02:47.859Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e5435458a2b753577f56c0a0510678184ee4f22ba2d1b4676f20c039781307ab [stream]
+[debug] [2025-08-29T20:02:47.861Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/35ffec029a911567e32f80aaa19e81e2eaf057b5f3fb847905916f69ca8e6301 [none]
+[debug] [2025-08-29T20:02:47.861Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/35ffec029a911567e32f80aaa19e81e2eaf057b5f3fb847905916f69ca8e6301 [stream]
+[debug] [2025-08-29T20:02:47.863Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f1ec2c9a59affe7f6c4c043db093f1ec9072006016ac146a7b037464f622d907 [none]
+[debug] [2025-08-29T20:02:47.863Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f1ec2c9a59affe7f6c4c043db093f1ec9072006016ac146a7b037464f622d907 [stream]
+[debug] [2025-08-29T20:02:47.864Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8604704f8cf69a90025ee27578133bf1097888996426d83b2b3c6b6ba3a3f768 [none]
+[debug] [2025-08-29T20:02:47.864Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8604704f8cf69a90025ee27578133bf1097888996426d83b2b3c6b6ba3a3f768 [stream]
+[debug] [2025-08-29T20:02:47.866Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c67b580463e69c7fad63e213c103e21e6b477652dfdc8a30ecc5d24b617a31f4 [none]
+[debug] [2025-08-29T20:02:47.866Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c67b580463e69c7fad63e213c103e21e6b477652dfdc8a30ecc5d24b617a31f4 [stream]
+[debug] [2025-08-29T20:02:47.869Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f9162646cedaece9846a75787a83000bef0c01e5e94ccdf52baf9abfd2964968 [none]
+[debug] [2025-08-29T20:02:47.869Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f9162646cedaece9846a75787a83000bef0c01e5e94ccdf52baf9abfd2964968 [stream]
+[debug] [2025-08-29T20:02:47.872Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/86417f60c70ac9e03f6305c8a4817cb6a4c55374d41106cbd2d7dba1867b86c6 [none]
+[debug] [2025-08-29T20:02:47.872Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/86417f60c70ac9e03f6305c8a4817cb6a4c55374d41106cbd2d7dba1867b86c6 [stream]
+[debug] [2025-08-29T20:02:47.874Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8c6eaa3e654a5eb26c696fbfaab0d9d67ca4eb36ca149ca6debab1b286ddd6ad [none]
+[debug] [2025-08-29T20:02:47.874Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8c6eaa3e654a5eb26c696fbfaab0d9d67ca4eb36ca149ca6debab1b286ddd6ad [stream]
+[debug] [2025-08-29T20:02:47.876Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/4b297add4aa11ec322a63bf1f5cbb63b3d79a8af13be56203acffae4ef39a2af [none]
+[debug] [2025-08-29T20:02:47.876Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/4b297add4aa11ec322a63bf1f5cbb63b3d79a8af13be56203acffae4ef39a2af [stream]
+[debug] [2025-08-29T20:02:47.878Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/459577cf9cad319663f6ee8ea6b50b7656c996ed7c9470bb388e1450dfb2f242 [none]
+[debug] [2025-08-29T20:02:47.878Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/459577cf9cad319663f6ee8ea6b50b7656c996ed7c9470bb388e1450dfb2f242 [stream]
+[debug] [2025-08-29T20:02:47.879Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d00d2c72d4428b0e3d68713e1f4606b630a777975fb8c6bd7779e2e589369cac [none]
+[debug] [2025-08-29T20:02:47.880Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d00d2c72d4428b0e3d68713e1f4606b630a777975fb8c6bd7779e2e589369cac [stream]
+[debug] [2025-08-29T20:02:47.882Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/38b1d77434a3d759045cbe5429b077f14e358f8262602b11b851b8187a0c9282 [none]
+[debug] [2025-08-29T20:02:47.882Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/38b1d77434a3d759045cbe5429b077f14e358f8262602b11b851b8187a0c9282 [stream]
+[debug] [2025-08-29T20:02:47.884Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/22a20666acc378fecbd9feaf6466dc6af2eb74e303d8aa2a9955155054ada6ab [none]
+[debug] [2025-08-29T20:02:47.884Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/22a20666acc378fecbd9feaf6466dc6af2eb74e303d8aa2a9955155054ada6ab [stream]
+[debug] [2025-08-29T20:02:47.886Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/00197232f12d1a31f8d65253d76bba01ab6147c79a12f68473bf35fc8ad64c47 [none]
+[debug] [2025-08-29T20:02:47.886Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/00197232f12d1a31f8d65253d76bba01ab6147c79a12f68473bf35fc8ad64c47 [stream]
+[debug] [2025-08-29T20:02:47.888Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/02220dcb6ebe596fa02b0668a407402d276bb44b8409992b5d9135ab3087bc42 [none]
+[debug] [2025-08-29T20:02:47.888Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/02220dcb6ebe596fa02b0668a407402d276bb44b8409992b5d9135ab3087bc42 [stream]
+[debug] [2025-08-29T20:02:47.889Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/a536d2eb70e6fdbfce0e8a78f6a4cdd4317089bd30ed63731996fe36aa1c474f [none]
+[debug] [2025-08-29T20:02:47.889Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/a536d2eb70e6fdbfce0e8a78f6a4cdd4317089bd30ed63731996fe36aa1c474f [stream]
+[debug] [2025-08-29T20:02:47.890Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/1b785876166cdca60b3c6db34f1481633683f11ac07544b655e9a914476492cb [none]
+[debug] [2025-08-29T20:02:47.891Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/1b785876166cdca60b3c6db34f1481633683f11ac07544b655e9a914476492cb [stream]
+[debug] [2025-08-29T20:02:47.892Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/5a8eae1b22420e0c36a9cc6e96019eac82a99b617141451a8e8334def77a877f [none]
+[debug] [2025-08-29T20:02:47.892Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/5a8eae1b22420e0c36a9cc6e96019eac82a99b617141451a8e8334def77a877f [stream]
+[debug] [2025-08-29T20:02:47.893Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/ac342d3d8f47f162092a42a5b658e05e0a39d165efc2ba25412171234506217f [none]
+[debug] [2025-08-29T20:02:47.893Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/ac342d3d8f47f162092a42a5b658e05e0a39d165efc2ba25412171234506217f [stream]
+[debug] [2025-08-29T20:02:47.895Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8593a0cee4431dfc685a1302eecb531544196f804bd2fced2804ea9b82acf4cd [none]
+[debug] [2025-08-29T20:02:47.896Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8593a0cee4431dfc685a1302eecb531544196f804bd2fced2804ea9b82acf4cd [stream]
+[debug] [2025-08-29T20:02:47.897Z] [hosting][populate queue][FINAL] {"max":3212,"min":3212,"avg":3212,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":3270}
+[debug] [2025-08-29T20:02:47.897Z] [hosting] uploads queued: 30
+[debug] [2025-08-29T20:02:49.198Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e5435458a2b753577f56c0a0510678184ee4f22ba2d1b4676f20c039781307ab 200
+[debug] [2025-08-29T20:02:49.198Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e5435458a2b753577f56c0a0510678184ee4f22ba2d1b4676f20c039781307ab [stream]
+[debug] [2025-08-29T20:02:49.291Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/a536d2eb70e6fdbfce0e8a78f6a4cdd4317089bd30ed63731996fe36aa1c474f 200
+[debug] [2025-08-29T20:02:49.291Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/a536d2eb70e6fdbfce0e8a78f6a4cdd4317089bd30ed63731996fe36aa1c474f [stream]
+[debug] [2025-08-29T20:02:49.299Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/459577cf9cad319663f6ee8ea6b50b7656c996ed7c9470bb388e1450dfb2f242 200
+[debug] [2025-08-29T20:02:49.299Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/459577cf9cad319663f6ee8ea6b50b7656c996ed7c9470bb388e1450dfb2f242 [stream]
+[debug] [2025-08-29T20:02:49.302Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/fea02f56c0f30fcdee02b75703873ea85b1dd743441b9171e7a0ca21fe9d23c8 200
+[debug] [2025-08-29T20:02:49.302Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/fea02f56c0f30fcdee02b75703873ea85b1dd743441b9171e7a0ca21fe9d23c8 [stream]
+[debug] [2025-08-29T20:02:49.306Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/22a20666acc378fecbd9feaf6466dc6af2eb74e303d8aa2a9955155054ada6ab 200
+[debug] [2025-08-29T20:02:49.306Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/22a20666acc378fecbd9feaf6466dc6af2eb74e303d8aa2a9955155054ada6ab [stream]
+[debug] [2025-08-29T20:02:49.330Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/998c37f3e553998be7766c58b18462716b09de5236c3eff0b13caa75b3449775 200
+[debug] [2025-08-29T20:02:49.330Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/998c37f3e553998be7766c58b18462716b09de5236c3eff0b13caa75b3449775 [stream]
+[debug] [2025-08-29T20:02:49.366Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/4b297add4aa11ec322a63bf1f5cbb63b3d79a8af13be56203acffae4ef39a2af 200
+[debug] [2025-08-29T20:02:49.366Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/4b297add4aa11ec322a63bf1f5cbb63b3d79a8af13be56203acffae4ef39a2af [stream]
+[debug] [2025-08-29T20:02:49.367Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d00d2c72d4428b0e3d68713e1f4606b630a777975fb8c6bd7779e2e589369cac 200
+[debug] [2025-08-29T20:02:49.367Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d00d2c72d4428b0e3d68713e1f4606b630a777975fb8c6bd7779e2e589369cac [stream]
+[debug] [2025-08-29T20:02:49.370Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/00197232f12d1a31f8d65253d76bba01ab6147c79a12f68473bf35fc8ad64c47 200
+[debug] [2025-08-29T20:02:49.370Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/00197232f12d1a31f8d65253d76bba01ab6147c79a12f68473bf35fc8ad64c47 [stream]
+[debug] [2025-08-29T20:02:49.378Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/012bcafb0efdfe80db50fbe142f9a35d09cb28ede72ef4a2bd151bb63ec0caa6 200
+[debug] [2025-08-29T20:02:49.378Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/012bcafb0efdfe80db50fbe142f9a35d09cb28ede72ef4a2bd151bb63ec0caa6 [stream]
+[debug] [2025-08-29T20:02:49.379Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/ac342d3d8f47f162092a42a5b658e05e0a39d165efc2ba25412171234506217f 200
+[debug] [2025-08-29T20:02:49.379Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/ac342d3d8f47f162092a42a5b658e05e0a39d165efc2ba25412171234506217f [stream]
+[debug] [2025-08-29T20:02:49.380Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c67b580463e69c7fad63e213c103e21e6b477652dfdc8a30ecc5d24b617a31f4 200
+[debug] [2025-08-29T20:02:49.380Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c67b580463e69c7fad63e213c103e21e6b477652dfdc8a30ecc5d24b617a31f4 [stream]
+[debug] [2025-08-29T20:02:49.387Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c3c8f68e142192011548935b068352bb8e8d9b16f2b5b2e126564fbf3f6c4e72 200
+[debug] [2025-08-29T20:02:49.387Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/c3c8f68e142192011548935b068352bb8e8d9b16f2b5b2e126564fbf3f6c4e72 [stream]
+[debug] [2025-08-29T20:02:49.390Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8593a0cee4431dfc685a1302eecb531544196f804bd2fced2804ea9b82acf4cd 200
+[debug] [2025-08-29T20:02:49.390Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8593a0cee4431dfc685a1302eecb531544196f804bd2fced2804ea9b82acf4cd [stream]
+[debug] [2025-08-29T20:02:49.432Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/02220dcb6ebe596fa02b0668a407402d276bb44b8409992b5d9135ab3087bc42 200
+[debug] [2025-08-29T20:02:49.432Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/02220dcb6ebe596fa02b0668a407402d276bb44b8409992b5d9135ab3087bc42 [stream]
+[debug] [2025-08-29T20:02:49.453Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/eb31286804359eac2f0966c89af0b2234f9e38b5362902fbb62e80c7b404382d 200
+[debug] [2025-08-29T20:02:49.454Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/eb31286804359eac2f0966c89af0b2234f9e38b5362902fbb62e80c7b404382d [stream]
+[debug] [2025-08-29T20:02:49.455Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/5a8eae1b22420e0c36a9cc6e96019eac82a99b617141451a8e8334def77a877f 200
+[debug] [2025-08-29T20:02:49.455Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/5a8eae1b22420e0c36a9cc6e96019eac82a99b617141451a8e8334def77a877f [stream]
+[debug] [2025-08-29T20:02:49.480Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/726cfeb37cd75a6ca9ab83812508d3e8c04ea27070f517868486230c4f33689d 200
+[debug] [2025-08-29T20:02:49.480Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/726cfeb37cd75a6ca9ab83812508d3e8c04ea27070f517868486230c4f33689d [stream]
+[debug] [2025-08-29T20:02:49.496Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8b2ed48368dc61997608bc390e41fff862b5c21afd0c77a13efa513ef3084ddf 200
+[debug] [2025-08-29T20:02:49.496Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8b2ed48368dc61997608bc390e41fff862b5c21afd0c77a13efa513ef3084ddf [stream]
+[debug] [2025-08-29T20:02:49.497Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/35ffec029a911567e32f80aaa19e81e2eaf057b5f3fb847905916f69ca8e6301 200
+[debug] [2025-08-29T20:02:49.498Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/35ffec029a911567e32f80aaa19e81e2eaf057b5f3fb847905916f69ca8e6301 [stream]
+[debug] [2025-08-29T20:02:49.504Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/86417f60c70ac9e03f6305c8a4817cb6a4c55374d41106cbd2d7dba1867b86c6 200
+[debug] [2025-08-29T20:02:49.504Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/86417f60c70ac9e03f6305c8a4817cb6a4c55374d41106cbd2d7dba1867b86c6 [stream]
+[debug] [2025-08-29T20:02:49.513Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/38b1d77434a3d759045cbe5429b077f14e358f8262602b11b851b8187a0c9282 200
+[debug] [2025-08-29T20:02:49.513Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/38b1d77434a3d759045cbe5429b077f14e358f8262602b11b851b8187a0c9282 [stream]
+[debug] [2025-08-29T20:02:49.529Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8604704f8cf69a90025ee27578133bf1097888996426d83b2b3c6b6ba3a3f768 200
+[debug] [2025-08-29T20:02:49.529Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8604704f8cf69a90025ee27578133bf1097888996426d83b2b3c6b6ba3a3f768 [stream]
+[debug] [2025-08-29T20:02:49.538Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f9162646cedaece9846a75787a83000bef0c01e5e94ccdf52baf9abfd2964968 200
+[debug] [2025-08-29T20:02:49.538Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f9162646cedaece9846a75787a83000bef0c01e5e94ccdf52baf9abfd2964968 [stream]
+[debug] [2025-08-29T20:02:49.539Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d5af4bb5d4d55e9a24880b11c3e0c89486f4ffe693dc9d7a97b0aaf117efb767 200
+[debug] [2025-08-29T20:02:49.539Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/d5af4bb5d4d55e9a24880b11c3e0c89486f4ffe693dc9d7a97b0aaf117efb767 [stream]
+[debug] [2025-08-29T20:02:49.597Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f1ec2c9a59affe7f6c4c043db093f1ec9072006016ac146a7b037464f622d907 200
+[debug] [2025-08-29T20:02:49.597Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/f1ec2c9a59affe7f6c4c043db093f1ec9072006016ac146a7b037464f622d907 [stream]
+[debug] [2025-08-29T20:02:49.608Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/1b785876166cdca60b3c6db34f1481633683f11ac07544b655e9a914476492cb 200
+[debug] [2025-08-29T20:02:49.608Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/1b785876166cdca60b3c6db34f1481633683f11ac07544b655e9a914476492cb [stream]
+[debug] [2025-08-29T20:02:49.613Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/61904915b570d325a1479b1094b955fd419263565f047973fcfbc4e77b463159 200
+[debug] [2025-08-29T20:02:49.614Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/61904915b570d325a1479b1094b955fd419263565f047973fcfbc4e77b463159 [stream]
+[debug] [2025-08-29T20:02:49.646Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e647e73c2a3b5ce7ab044fc99af93025309179e9aefeedc633e79a07aeb85785 200
+[debug] [2025-08-29T20:02:49.646Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/e647e73c2a3b5ce7ab044fc99af93025309179e9aefeedc633e79a07aeb85785 [stream]
+[debug] [2025-08-29T20:02:49.652Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8c6eaa3e654a5eb26c696fbfaab0d9d67ca4eb36ca149ca6debab1b286ddd6ad 200
+[debug] [2025-08-29T20:02:49.652Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/lar-seguro-76fan/versions/4a8f4f11be0b867a/files/8c6eaa3e654a5eb26c696fbfaab0d9d67ca4eb36ca149ca6debab1b286ddd6ad [stream]
+[debug] [2025-08-29T20:02:49.652Z] [hosting][upload queue][FINAL] {"max":1821,"min":1369,"avg":1613.0666666666666,"active":0,"complete":30,"success":30,"errored":0,"retried":0,"total":30,"elapsed":1827}
+[info] +  hosting[lar-seguro-76fan]: file upload complete 
+[debug] [2025-08-29T20:02:49.654Z] [hosting] deploy completed after 5421ms
+[info] i  functions: Skipping the deploy of unchanged functions. 
+[info] +  functions[api(us-central1)] Skipped (No changes detected) 
+[info] i  functions: updating Node.js 20 (2nd Gen) function firebase-frameworks-lar-seguro-76fan:ssrlarseguro76fan(us-central1)... 
+[debug] [2025-08-29T20:02:49.667Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:49.667Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:49.668Z] >>> [apiv2][query] PATCH https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan updateMask=name%2CbuildConfig.runtime%2CbuildConfig.entryPoint%2CbuildConfig.source.storageSource.bucket%2CbuildConfig.source.storageSource.object%2CbuildConfig.environmentVariables%2CbuildConfig.sourceToken%2CserviceConfig.environmentVariables%2CserviceConfig.ingressSettings%2CserviceConfig.timeoutSeconds%2CserviceConfig.serviceAccountEmail%2CserviceConfig.availableMemory%2CserviceConfig.minInstanceCount%2CserviceConfig.maxInstanceCount%2CserviceConfig.maxInstanceRequestConcurrency%2CserviceConfig.availableCpu%2CserviceConfig.vpcConnector%2CserviceConfig.vpcConnectorEgressSettings%2Clabels
+[debug] [2025-08-29T20:02:49.668Z] >>> [apiv2][body] PATCH https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan {"name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-uploads-951306744726.us-central1.cloudfunctions.appspot.com","object":"c8443071-c9ab-48ee-8171-84244d3cc854.zip"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""}},"serviceConfig":{"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":null,"timeoutSeconds":null,"serviceAccountEmail":null,"availableMemory":"256Mi","minInstanceCount":null,"maxInstanceCount":null,"maxInstanceRequestConcurrency":80,"availableCpu":"1","vpcConnector":null,"vpcConnectorEgressSettings":null},"labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"}}
+[debug] [2025-08-29T20:02:51.892Z] <<< [apiv2][status] PATCH https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan 200
+[debug] [2025-08-29T20:02:51.893Z] <<< [apiv2][body] PATCH https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2"},"done":false}
+[debug] [2025-08-29T20:02:51.894Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:51.894Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:51.894Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:02:52.999Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:02:52.999Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:02:53.511Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:02:53.511Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:53.511Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:53.511Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:02:54.640Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:02:54.640Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:02:55.646Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:02:55.647Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:55.647Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:55.647Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:02:56.688Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:02:56.688Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:02:58.703Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:02:58.704Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:58.704Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:02:58.704Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:02:59.811Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:02:59.811Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:03:03.814Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:03:03.815Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:03.815Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:03.815Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:03:04.852Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:03:04.854Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:03:24.274Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:03:24.275Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:24.275Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:24.275Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:03:25.519Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:03:25.519Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:03:35.529Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:03:35.530Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:35.530Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:35.531Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:03:36.893Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:03:36.893Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:03:46.898Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:03:46.899Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:46.900Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:46.901Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:03:48.216Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:03:48.216Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:03:58.233Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:03:58.233Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:58.234Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:03:58.235Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:03:59.457Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:03:59.457Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:04:09.470Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:04:09.471Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:09.471Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:09.471Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:04:10.683Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:04:10.683Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:04:20.684Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:04:20.685Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:20.685Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:20.686Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:04:21.919Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:04:21.919Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:04:31.934Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:04:31.935Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:31.935Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:31.935Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:04:33.309Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:04:33.309Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
+[debug] [2025-08-29T20:04:43.321Z] [update-firebase-frameworks-lar-seguro-76fan-us-central1-ssrlarseguro76fan] Retrying task index 0
+[debug] [2025-08-29T20:04:43.322Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:43.322Z] Checked if tokens are valid: true, expires at: 1756501154639
+[debug] [2025-08-29T20:04:43.322Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 [none]
+[debug] [2025-08-29T20:04:44.466Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 200
+[debug] [2025-08-29T20:04:44.466Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26 {"name":"projects/lar-seguro-76fan/locations/us-central1/operations/operation-1756497770981-63d8681b0294c-885a91ce-e4e02b26","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2025-08-29T20:02:51.887009317Z","target":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/lar-seguro-76fan/locations/us-central1/functions/ssrlarseguro76fan","buildConfig":{"runtime":"nodejs20","entryPoint":"ssrlarseguro76fan","source":{"storageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756497771832465"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/lar-seguro-76fan/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-951306744726-us-central1","object":"ssrlarseguro76fan/function-source.zip","generation":"1756495598470352"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/lar-seguro-76fan/serviceAccounts/951306744726-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","timeoutSeconds":60,"environmentVariables":{"VERCEL_URL":"lar-seguro-76fan.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","__FIREBASE_DEFAULTS__":"{\"config\":{\"projectId\":\"lar-seguro-76fan\",\"appId\":\"1:951306744726:web:d57961e8dc59a8648fe3b7\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\",\"apiKey\":\"AIzaSyAFrH7XH1JtVUGB6RWnNOwC4izUTmIKBgg\",\"authDomain\":\"lar-seguro-76fan.firebaseapp.com\",\"messagingSenderId\":\"951306744726\"},\"_authTokenSyncURL\":\"/__session\"}","FIREBASE_CONFIG":"{\"projectId\":\"lar-seguro-76fan\",\"storageBucket\":\"lar-seguro-76fan.firebasestorage.app\"}","GCLOUD_PROJECT":"lar-seguro-76fan","EVENTARC_CLOUD_EVENT_SOURCE":"projects/lar-seguro-76fan/locations/us-central1/services/ssrlarseguro76fan","FUNCTION_TARGET":"ssrlarseguro76fan","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrlarseguro76fan-s4nfcoboha-uc.a.run.app","serviceAccountEmail":"951306744726-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrlarseguro76fan-00019-dir","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-lar-seguro-76fan","firebase-functions-hash":"73020f656b413abb653ef3a5cbd02bab243c9221"},"environment":"GEN_2","url":"https://us-central1-lar-seguro-76fan.cloudfunctions.net/ssrlarseguro76fan","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=us-central1/39521bd0-3b09-4d13-97b3-71d3689656d7?project=951306744726"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/951306744726/locations/us-central1/builds/39521bd0-3b09-4d13-97b3-71d3689656d7"},"done":false}
